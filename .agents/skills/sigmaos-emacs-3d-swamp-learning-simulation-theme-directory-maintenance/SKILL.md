@@ -1,6 +1,6 @@
 ---
 name: sigmaos-emacs-3d-swamp-learning-simulation-theme-directory-maintenance
-description: Maintain SigmaOS-emacs-3d-swamp-learning-simulation-theme-directory (system): No GitHub description is set; component scope remains unclassified.
+description: "Maintain SigmaOS-emacs-3d-swamp-learning-simulation-theme-directory (system): No GitHub description is set; component scope remains unclassified."
 ---
 
 # SigmaOS-emacs-3d-swamp-learning-simulation-theme-directory Maintenance & Parity Skill
